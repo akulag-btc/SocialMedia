@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.2.final using JasperReports Library version 6.21.2-8434a0bd7c3bbc37cbf916f2968d35e4b165821a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="user_text" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4b4e26de-2654-4a14-a3fb-ee0af0382d4a">
+    <property name="com.jaspersoft.studio.data.defaultdataadapter" value="user_report.json"/>
+    <subDataset name="posts" uuid="c6d5031f-c868-4a29-a3ea-38459e7e7258">
+        <property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter (3)"/>
+        <queryString language="json">
+            <![CDATA[posts]]>
+        </queryString>
+        <field name="postId" class="java.lang.Long">
+            <property name="net.sf.jasperreports.json.field.expression" value="postId"/>
+        </field>
+
+        <field name="postTitle" class="java.lang.String">
+            <property name="net.sf.jasperreports.json.field.expression" value="postTitle"/>
+        </field>
+
+        <field name="postContent" class="java.lang.String">
+            <property name="net.sf.jasperreports.json.field.expression" value="postContent"/>
+        </field>
+
+        <field name="postCreatedAt" class="java.lang.String">
+            <property name="net.sf.jasperreports.json.field.expression" value="postCreatedAt"/>
+        </field>
+
+        <field name="postUpdatedAt" class="java.lang.String">
+            <property name="net.sf.jasperreports.json.field.expression" value="postUpdatedAt"/>
+        </field>
+
+    </subDataset>
+    <queryString language="json">
+        <![CDATA[]]>
+    </queryString>
+    <field name="postId" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="postId"/>
+        <fieldDescription><![CDATA[postId]]></fieldDescription>
+    </field>
+    <field name="postTitle" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="postTitle"/>
+        <fieldDescription><![CDATA[postTitle]]></fieldDescription>
+    </field>
+    <field name="content" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="content"/>
+        <fieldDescription><![CDATA[content]]></fieldDescription>
+    </field>
+    <field name="createdAt" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="createdAt"/>
+        <fieldDescription><![CDATA[createdAt]]></fieldDescription>
+    </field>
+    <field name="updatedAt" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="updatedAt"/>
+        <fieldDescription><![CDATA[updatedAt]]></fieldDescription>
+    </field>
+    <background>
+        <band splitType="Stretch"/>
+    </background>
+    <title>
+        <band height="66" splitType="Stretch">
+            <staticText>
+                <reportElement mode="Opaque" x="0" y="0" width="572" height="60" forecolor="#080101" backcolor="#C13584" uuid="fae1522a-8efc-49af-9393-f327f18c0b4b"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font size="24" isBold="true"/>
+                </textElement>
+                <text><![CDATA[Posts Report In List Format]]></text>
+            </staticText>
+        </band>
+    </title>
+    <detail>
+        <band height="58">
+            <componentElement>
+                <reportElement x="60" y="10" width="403" height="48" uuid="2f02882a-1a4c-40bf-93dd-04673bf0c9ae"/>
+                <jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+                    <datasetRun subDataset="posts" uuid="19f4f063-c102-4ea5-b6dd-4c81ab0c9c34">
+                        <dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE})]]></dataSourceExpression>
+                    </datasetRun>
+                    <jr:listContents height="48" width="403">
+                        <textField>
+                            <reportElement x="30" y="0" width="60" height="30" uuid="b12a4b08-5890-4998-8748-a5a654517ec2"/>
+                            <textFieldExpression><![CDATA[$F{postId}]]></textFieldExpression>
+                        </textField>
+                        <textField>
+                            <reportElement x="90" y="0" width="70" height="30" uuid="49e668ee-8519-4fed-b6cf-ba191cf37a3f"/>
+                            <textFieldExpression><![CDATA[$F{postTitle}]]></textFieldExpression>
+                        </textField>
+                        <textField>
+                            <reportElement stretchType="ElementGroupHeight" x="160" y="0" width="70" height="30" uuid="49d36875-4b31-4ecd-941d-c17591b7681f"/>
+                            <textFieldExpression><![CDATA[$F{postContent}]]></textFieldExpression>
+                        </textField>
+                        <textField>
+                            <reportElement x="230" y="0" width="70" height="30" uuid="1e24ea9b-0778-4230-9031-31db554c532d"/>
+                            <textFieldExpression><![CDATA[$F{postCreatedAt}]]></textFieldExpression>
+                        </textField>
+                        <textField>
+                            <reportElement x="300" y="0" width="80" height="30" uuid="293224ae-1a47-4497-b8f1-8efdc25ff17f"/>
+                            <textFieldExpression><![CDATA[$F{postUpdatedAt}]]></textFieldExpression>
+                        </textField>
+                    </jr:listContents>
+                </jr:list>
+            </componentElement>
+        </band>
+    </detail>
+</jasperReport>

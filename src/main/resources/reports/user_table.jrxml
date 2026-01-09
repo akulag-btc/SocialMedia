@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.2.final using JasperReports Library version 6.21.2-8434a0bd7c3bbc37cbf916f2968d35e4b165821a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="user_table" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="719b1aed-b03f-43ab-8a69-59bc5f30f6d3">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="user_report.json"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#73B6F5">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#ABF2F5">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="posts" uuid="02830e37-f59c-4efa-81ee-9127b57f3f86">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="user_report.json"/>
+		<queryString language="json">
+			<![CDATA[]]>
+		</queryString>
+		<field name="postId" class="java.lang.Long">
+			<property name="net.sf.jasperreports.json.field.expression" value="postId"/>
+			<fieldDescription><![CDATA[postId]]></fieldDescription>
+		</field>
+		<field name="postTitle" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="postTitle"/>
+			<fieldDescription><![CDATA[postTitle]]></fieldDescription>
+		</field>
+		<field name="postContent" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="postContent"/>
+			<fieldDescription><![CDATA[postContent]]></fieldDescription>
+		</field>
+		<field name="postCreatedAt" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="postCreatedAt"/>
+			<fieldDescription><![CDATA[postCreatedAt]]></fieldDescription>
+		</field>
+		<field name="postUpdatedAt" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="postUpdatedAt"/>
+		</field>
+	</subDataset>
+	<queryString language="json">
+		<![CDATA[]]>
+	</queryString>
+	<field name="postId" class="java.lang.Long">
+		<property name="net.sf.jasperreports.json.field.expression" value="postId"/>
+		<fieldDescription><![CDATA[postId]]></fieldDescription>
+	</field>
+	<field name="postTitle" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="postTitle"/>
+		<fieldDescription><![CDATA[postTitle]]></fieldDescription>
+	</field>
+	<field name="postContent" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="postContent"/>
+		<fieldDescription><![CDATA[postContent]]></fieldDescription>
+	</field>
+	<field name="postCreatedAt" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="postCreatedAt"/>
+		<fieldDescription><![CDATA[postCreatedAt]]></fieldDescription>
+	</field>
+	<field name="postUpdatedAt" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="postUpdatedAt"/>
+		<fieldDescription><![CDATA[postUpdatedAt]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement mode="Opaque" x="0" y="0" width="572" height="79" backcolor="#C13584" uuid="7c8ca1c8-71e6-4a04-9431-9884952d27ee"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="none">
+					<font size="24" isBold="true"/>
+				</textElement>
+				<text><![CDATA[User Report in Table Form]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="18"/>
+	</columnHeader>
+	<detail>
+		<band height="220" splitType="Stretch">
+			<componentElement>
+				<reportElement x="0" y="0" width="572" height="200" uuid="996595a6-8f1c-4e38-87d6-6508b1d97e6e">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.components.autoresize.proportional" value="true"/>
+					<property name="com.jaspersoft.studio.components.autoresize.next" value="true"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="posts" uuid="85f9450b-0a86-4832-a468-d02ea0f18944">
+						<dataSourceExpression><![CDATA[$P{REPORT_DATA_SOURCE}]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="115" uuid="cc9a1ff2-e2b7-47ea-8c7e-a1c0a9ab921b">
+						<jr:tableHeader style="Table_TH" height="30"/>
+						<jr:columnHeader style="Table_CH" height="30">
+							<staticText>
+								<reportElement x="0" y="0" width="115" height="30" uuid="d92736ec-fe38-4cd2-b46e-f9002300d9c8"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+								<text><![CDATA[Id]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="115" height="30" uuid="5bfb2a27-06b3-4c92-90a8-9fb7a1dcfd3b"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<textFieldExpression><![CDATA[$F{postId}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="115" uuid="1aa5b56c-0338-4f43-ab97-ce4f322bb4df">
+						<jr:tableHeader style="Table_TH" height="30"/>
+						<jr:columnHeader style="Table_CH" height="30">
+							<staticText>
+								<reportElement x="0" y="0" width="115" height="30" uuid="e467302c-56c6-4ab5-a188-a2180b97a4ab"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<text><![CDATA[Title]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="115" height="30" uuid="e5aa36c8-2e0c-4006-b6d9-618756d990fa"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<textFieldExpression><![CDATA[$F{postTitle}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="114" uuid="bdb87a12-52f8-4733-aae4-658e023bb4ae">
+						<jr:tableHeader style="Table_TH" height="30"/>
+						<jr:columnHeader style="Table_CH" height="30">
+							<staticText>
+								<reportElement x="0" y="0" width="114" height="30" uuid="13eda262-5bf3-4fad-9cd9-1522946d7a0e"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<text><![CDATA[postContent]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="114" height="30" uuid="f69f15c4-ede8-4bcc-92fd-43661c2ffe53"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<textFieldExpression><![CDATA[$F{postContent}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="114" uuid="f7345117-25a4-4596-a665-74a105df58c2">
+						<jr:tableHeader style="Table_TH" height="30"/>
+						<jr:columnHeader style="Table_CH" height="30">
+							<staticText>
+								<reportElement x="0" y="0" width="114" height="30" uuid="bb320a51-d32b-4695-a332-eff14ab0a452"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<text><![CDATA[postCreatedAt]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="114" height="30" uuid="3276292c-8afd-419b-8162-8bdff93d8a1c"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<textFieldExpression><![CDATA[$F{postCreatedAt}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="114" uuid="a0eb0203-0533-4f5d-a4ff-8b0c60fd77a6">
+						<jr:tableHeader style="Table_TH" height="30"/>
+						<jr:columnHeader style="Table_CH" height="30">
+							<staticText>
+								<reportElement x="0" y="0" width="114" height="30" uuid="636e6240-6f6c-4642-a351-39bb196f07c6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<text><![CDATA[postUpdatedAt]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="114" height="30" uuid="65a03557-85d3-4119-b8d1-3d0cafcf615c"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle"/>
+								<textFieldExpression><![CDATA[$F{postUpdatedAt}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+	</detail>
+</jasperReport>
